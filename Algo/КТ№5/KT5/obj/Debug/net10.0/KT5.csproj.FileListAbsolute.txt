@@ -1,0 +1,16 @@
+C:\Users\bebe\Documents\Course 4\Algo\КТ№5\KT5\bin\Debug\net10.0\KT5.exe
+C:\Users\bebe\Documents\Course 4\Algo\КТ№5\KT5\bin\Debug\net10.0\KT5.deps.json
+C:\Users\bebe\Documents\Course 4\Algo\КТ№5\KT5\bin\Debug\net10.0\KT5.runtimeconfig.json
+C:\Users\bebe\Documents\Course 4\Algo\КТ№5\KT5\bin\Debug\net10.0\KT5.dll
+C:\Users\bebe\Documents\Course 4\Algo\КТ№5\KT5\bin\Debug\net10.0\KT5.pdb
+C:\Users\bebe\Documents\Course 4\Algo\КТ№5\KT5\obj\Debug\net10.0\KT5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bebe\Documents\Course 4\Algo\КТ№5\KT5\obj\Debug\net10.0\KT5.AssemblyInfoInputs.cache
+C:\Users\bebe\Documents\Course 4\Algo\КТ№5\KT5\obj\Debug\net10.0\KT5.AssemblyInfo.cs
+C:\Users\bebe\Documents\Course 4\Algo\КТ№5\KT5\obj\Debug\net10.0\KT5.csproj.CoreCompileInputs.cache
+C:\Users\bebe\Documents\Course 4\Algo\КТ№5\KT5\obj\Debug\net10.0\KT5.dll
+C:\Users\bebe\Documents\Course 4\Algo\КТ№5\KT5\obj\Debug\net10.0\refint\KT5.dll
+C:\Users\bebe\Documents\Course 4\Algo\КТ№5\KT5\obj\Debug\net10.0\KT5.pdb
+C:\Users\bebe\Documents\Course 4\Algo\КТ№5\KT5\obj\Debug\net10.0\KT5.genruntimeconfig.cache
+C:\Users\bebe\Documents\Course 4\Algo\КТ№5\KT5\obj\Debug\net10.0\ref\KT5.dll
+C:\Users\bebe\Documents\Course 4\Algo\КТ№5\KT5\bin\Debug\net10.0\KT5.runtimeconfig.dev.json
+C:\Users\bebe\Documents\Course 4\Algo\КТ№5\KT5\obj\Debug\net10.0\KT5.csproj.Up2Date
